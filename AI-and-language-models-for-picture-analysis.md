@@ -18,5 +18,3 @@ Automatically detects/assigns your gender. (An no, its **not** based just on the
 
 AI gender detection and a very quick picture description. The description tool uses "male", "female" and sometimes "a person", possibly if the picture is on the more androgynous side 🤔
 
-
-(Just my go to tools when the brainworms bite. Not reliable by any means! Use consciously!)
