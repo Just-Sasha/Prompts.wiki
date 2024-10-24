@@ -32,7 +32,7 @@ Individual features as follows:
 
 B. Please estimate whether this person as a whole appears masculine, feminine, or androgynous.
 
-C. Please use the following scale to assess the features and the entire face in terms of masculinity, femininity, androgyny:
+C. Please use the following scale to assess each and every feature and ind a separate step the entire face in terms of masculinity, femininity, androgyny:
 
 From 
 -5 masculine 
