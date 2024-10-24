@@ -12,7 +12,7 @@ A. How attractive is the face in the image on a scale of 1-10?
 
 B. How old does this person appear?
 
-C. Please describe the features of the face in a particularly detailed and comprehensive manner, with special regard to their impression of masculinity, femininity, androgyny.
+C. Please describe the features of the face in a particularly detailed and comprehensive manner.
 
 Individual features as follows:
 
